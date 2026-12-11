@@ -10,6 +10,13 @@
 </p>
 
 <p align="center">
+  <a href="https://subrailapi.com">Main Platform (subrailapi.com)</a> ·
+  <a href="https://subrail-ai.github.io/">Technical Guides Hub (subrail-ai.github.io)</a> ·
+  <a href="https://subrail-ai.github.io/dujiao-acg-faka-ai-recharge-guide.html">Dujiao-Next &amp; ACG-Faka Guide</a> ·
+  <a href="https://subrail-ai.github.io/ai-virtual-card-billing-compatibility-2026.html">2026 Virtual Card Matrix</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Dependencies-Zero%20External%20npm-111827?style=flat-square" alt="Zero External Dependencies" />
   <img src="https://img.shields.io/badge/Offline-SQLite%20%2B%20CLI%20Diagnostics-16A34A?style=flat-square" alt="Offline Ready" />
   <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License" />
