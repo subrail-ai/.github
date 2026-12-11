@@ -44,7 +44,9 @@ The **`subrail-ai`** repositories are built around two non-negotiable engineerin
 
 ---
 
-## Quick Local Verification
+## Quick Local Verification & Published Packages
+
+Official packages: npm [`@subrail/mcp-server`](https://www.npmjs.com/package/@subrail/mcp-server) · [`@subrail/sdk`](https://www.npmjs.com/package/@subrail/sdk) · [`@subrail/ai-subscription-card-matrix`](https://www.npmjs.com/package/@subrail/ai-subscription-card-matrix) · PyPI [`subrail`](https://pypi.org/project/subrail/)
 
 ```bash
 # Launch the self-hosted storefront gateway & buyer portal locally (no API key needed)
@@ -53,8 +55,14 @@ cd ai-auto-recharge-faka-plugin
 npm run start:gateway
 
 # Run offline Stripe decline_code diagnostics & Cursor FX buffer calculation
-npx -y github:subrail-ai/ai-subscription-card-matrix do_not_honor
-npx -y github:subrail-ai/ai-subscription-card-matrix buffer --service cursor_pro_business --face 20
+npx -y @subrail/ai-subscription-card-matrix do_not_honor
+npx -y @subrail/ai-subscription-card-matrix buffer --service cursor_pro_business --face 20
+
+# Run zero-signup SDK CLI demo or launch MCP server
+npx -y -p @subrail/sdk subrail demo
+npx -y -p @subrail/mcp-server subrail-mcp --help
 ```
+
+Claim **$500 free sandbox credits** (`sk_test_*`, no card required) at [subrailapi.com](https://subrailapi.com/login?lang=en&utm_source=github_org).
 
 *Disclaimer: Independent open-source fulfillment tooling and compatibility datasets. ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google), Grok (xAI), Cursor, Midjourney, Windsurf, Suno, Devin, Dujiao-Next, ACG-Faka, ZCard, Digiseller, Plati.Market, and Telegram belong to their respective owners.*
