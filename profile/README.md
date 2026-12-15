@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/banner.png" alt="SubRail Open Source — AI Subscriptions & Virtual Cards Toolkit" width="100%" />
+  <img src="https://raw.githubusercontent.com/subrail-ai/.github/main/profile/banner.png" alt="SubRail Open Source — AI Subscriptions & Virtual Cards Toolkit" width="100%" />
 </p>
 
 <h1 align="center">SubRail Open Source (<code>subrail-ai</code>)</h1>
